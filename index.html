@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu bản thân</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+
+</head>
+<body>
+
+    <nav>
+        <a href="#gtbanthan">Giới thiệu bản thân</a>
+        <a href="#lienhe">Gửi thông tin và liên hệ cùng tôi</a>
+    </nav>
+
+    <div>
+        <h1 id="gtbanthan" style="color: #CAEDFF;"> Giới thiệu bản thân</h1>
+        <div style="display: flex; justify-content: center; width: 100%;">
+            <img src="avatar.jpg" alt="Ảnh đại diện" width="240" height="240">
+        </div>
+        <div id="thongtincoban">
+            <h2 style="color: #D8B4F8">Thông tin cơ bản</h2>
+            <ul>
+                <div class="noidung">
+                <div>Tên: Đinh Khánh Đăng</div>
+                <div>MSSV: 23520224</div>
+                <div>Năm sinh: 27/07/2005</div>
+                <div>Khoa: Kỹ Thuật Máy Tính</div>
+                </div>
+
+            </ul>
+        </div>
+        <div id="sothich">
+ <H2 style="color:#D8B4F8">Sở thích</H2>
+        <h3 style="color:#FFC7EA">Món ăn</h3>
+        <ol>
+            <li>Quả na</li>
+            <li>Quả dừa</li>
+            <li>Quả ổi</li>
+        </ol>
+        <h3 style="color: #FFC7EA">Giải trí</h3>
+        <b>Trò chơi</b>
+        <ul>
+            <li> Chơi điện tử</li>
+            <li> Chơi bắn bi</li>
+            <li>Đá cầu</li>
+        </ul>
+        <b>Bài nhạc yêu thích</b>
+        <ul>
+            <li> Lạ lùng - Vũ</li>
+            <li> Em đi xa quá - Sơn Tùng</li>
+        </ul>
+        </div>
+       
+        <div id="phanmuctieu">
+ <h2 style="color:#D8B4F8">Mục tiêu của bản thân: </h2>
+        <table id="bangmuctieu">
+            <tr>
+                <th>Mục Tiêu</th>
+                <th>Thời Hạn</th>
+                <th>Hoàn Thành</th>
+            </tr>
+            <tr>
+                <td>Điểm trung bình môn web được 10.0</td>
+                <td>30/12/2025</td>
+                <td><input type="checkbox"> Đã hoàn thành</td>
+            </tr>
+            <tr>
+                <td>Đạt được chứng chỉ ngoại ngữ đủ tốt nghiệp</td>
+                <td>30/12/2025</td>
+                <td><input type="checkbox"> Đã hoàn thành</td>
+            </tr>
+            <tr>
+                <td>Chọn được công ty với vị trí backend developer</td>
+                <td>30/12/2027</td>
+                <td><input type="checkbox"> Đã hoàn thành</td>
+            </tr>
+        </table>
+    </div>
+        </div>
+       
+
+    <div id="lienhe">
+        <h1 style="color: #CAEDFF">Gửi thông tin và giao lưu cùng tôi</h1>
+        <form action="">
+            <label for="name">Họ và tên: </label>
+            <input type="text" name="" id="">
+            <br><br>
+
+            <label for="email">Email: </label>
+            <input type="text" name="" id="">
+            <br><br>
+
+            <label for="message">Tin nhắn: </label>
+            <br>
+            <textarea id="message" name="user_message" rows="6" cols="50" maxlength="500"></textarea>
+            <br><br>
+
+            <label for="gender">Giới tính: </label>
+            <br>
+            <input type="radio" name="gender"> Nam
+            <input type="radio" name="gender"> Nữ
+            <br><br>
+
+            <label for="hobbies">Sở thích: </label>
+            <br>
+            <input type="checkbox" name="gender"> Nghe nhạc
+            <input type="checkbox" name="gender"> Bơi lội
+            <input type="checkbox" name="gender"> Đi biển
+            <br><br>
+
+            <label for="major">Ngành:</label>
+            <select id="major" name="nganh_hoc">
+                <option value="">-- Chọn ngành học --</option>
+                <option value="khmt" selected>Khoa học Máy tính</option>
+                <option value="kt">Kỹ thuật Máy Tính</option>
+                <option value="HTTT">Hệ Thống Thông Tin</option>
+                <option value="nn">Ngoại ngữ</option>
+            </select>
+            <br><br>
+
+            <input type="submit" name="Gửi" id="">
+        </form>
+    </div>
+
+    <footer>
+        <p>@2025 23520224 Đinh Khánh Đăng</p>
+    </footer>
+</body>
+</html>

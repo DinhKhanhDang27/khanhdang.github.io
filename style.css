@@ -1,0 +1,59 @@
+        #gtbanthan {
+            background-color: #F3FDE8;
+        }
+
+
+
+        #thongtincoban {
+            background-image: url("anhhoa.jpg");
+            background-repeat: repeat;
+            text-align: center;
+            background-position: center;
+            background-color: white;
+
+        }
+
+        #thongtincoban .noidung {
+            background-color: white;
+            display: inline-block;
+
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-size: 24px;
+            -webkit-text-stroke: 1px black;
+            color: white;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+        }
+
+
+        nav,
+        footer {
+            background-color: #d4f2f4;
+            color: #0b0848;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #0b0848;
+        }
+
+        #lienhe{
+            border: 1px solid black;
+        }
+        #phanmuctieu{
+            border: 1px solid black;
+        }
+        #sothich{
+            border: 1px solid black;
+        }
